@@ -21,7 +21,7 @@ This is a complete list of tools that are currently available. There are current
 
 Name - VFScan
 
-Description - Scans all files to find vulnerabilities within a system
+Description - Scans images and documents to find vulnerabilities
 
 Use - 
 
