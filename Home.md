@@ -14,32 +14,40 @@ This is a placeholder for a brief description of what each is, how they are used
 
 # List of Tools
 
-This is a complete list of tools that are currently available.
+This is a complete list of tools that are currently available. There are currently 4 tools available at this time, including VFScan, PCCheck, VScrape, and DocBlock. Read below for a full description of each tool and how they can be used.
 
 
-## Tool 1
+## Vulnerable File Scanner
 
-Name
+Name - VFScan
 
-Description
+Description - Scans all files to find vulnerabilities within a system
 
-Use
+Use - 
 
-## Tool 2
+## Policy & Compliance Checker
 
-Name
+Name - PCCheck
 
-Description
+Description - Checks your policies and documentation to provide what else may be needed to achieve compliance in a given framework
 
-Use
+Use - 
 
-## Tool 3
+## Vendor Security Scraper
 
-Name
+Name - VScrape
 
-Description
+Description - Gathers information from a given URL to output what security and privacy practices exist for that vendor
 
-Use
+Use - 
+
+## Sensitive Information Concealer 
+
+Name - DocBlock
+
+Description - Hides sensitive information in your documents
+
+Use - 
 
 
 
